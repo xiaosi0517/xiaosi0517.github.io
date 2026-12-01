@@ -37,7 +37,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/photography/";
           },
-        },{id: "post-how-to-think-about-scalability-in-system",
+        },{id: "post-latte-art",
+        
+          title: "Latte Art",
+        
+        description: "From flow to flower.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/latte-art/";
+          
+        },
+      },{id: "post-how-to-think-about-scalability-in-system",
         
           title: "How to Think about scalability in system",
         
