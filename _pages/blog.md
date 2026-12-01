@@ -106,9 +106,17 @@ pagination:
   <ul class="post-list">
 
     {% if page.pagination.enabled %}
-      {% assign postlist = paginator.posts %}
+      {% comment %}Sort before slicing so pinned posts stay above regular posts across pages.{% endcomment %}
+      {% assign index_posts = site.posts | where_exp: "post", "post.tags contains 'blog-index'" %}
+      {% assign pinned_posts = index_posts | where: "pinned", true %}
+      {% assign regular_posts = index_posts | where_exp: "post", "post.pinned != true" %}
+      {% assign ordered_posts = pinned_posts | concat: regular_posts %}
+      {% assign offset = paginator.page | minus: 1 | times: paginator.per_page %}
+      {% assign postlist = ordered_posts | slice: offset, paginator.per_page %}
     {% else %}
-      {% assign postlist = site.posts %}
+      {% assign pinned_posts = site.posts | where: "pinned", true %}
+      {% assign regular_posts = site.posts | where_exp: "post", "post.pinned != true" %}
+      {% assign postlist = pinned_posts | concat: regular_posts %}
     {% endif %}
 
     {% for post in postlist %}
