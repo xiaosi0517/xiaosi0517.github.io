@@ -8,6 +8,12 @@ nav_order: 5
 ---
 
 <div class="photo-gallery">
+  <div class="photo-card photo-video-card">
+    <video class="photo-video" controls playsinline preload="metadata" aria-label="Photography video">
+      <source src="{{ '/assets/video/photography/photography-video.m4v' | relative_url }}" type="video/mp4">
+      Your browser does not support video playback.
+    </video>
+  </div>
   {% for photo in site.data.photos %}
     <div class="photo-card">
       <div class="photo-frame">
