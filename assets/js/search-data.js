@@ -37,9 +37,9 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/photography/";
           },
-        },{id: "post-latte-art",
+        },{id: "post-latte-art-from-flow-to-flower",
         
-          title: "Latte Art",
+          title: "Latte Art (From Flow to Flower)",
         
         description: "From flow to flower.",
         section: "Posts",
