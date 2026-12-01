@@ -18,7 +18,9 @@ nav_order: 5
     <div class="photo-pair">
       {% for photo in pair.photos %}
         <figure class="photo-pair-item">
-          <img src="{{ photo.image | prepend: '/assets/img/photography/' | relative_url }}" alt="{{ photo.alt | escape }}" loading="lazy" decoding="async">
+          <div class="photo-frame">
+            <img class="photo-image" src="{{ photo.image | prepend: '/assets/img/photography/' | relative_url }}" alt="{{ photo.alt | escape }}" loading="lazy" decoding="async">
+          </div>
           <figcaption class="photo-caption">Highway 1, near Alila <span class="photo-date">· 2026.11.17</span></figcaption>
         </figure>
       {% endfor %}
