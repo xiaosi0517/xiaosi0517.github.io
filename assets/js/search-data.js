@@ -37,7 +37,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/photography/";
           },
-        },{id: "post-latte-art-from-flow-to-flower",
+        },{id: "post-arpeggios-the-flow-of-music",
+        
+          title: "Arpeggios — The Flow of Music",
+        
+        description: "How notes arranged in time create a flowing musical texture.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/arpeggios-the-flow-of-music/";
+          
+        },
+      },{id: "post-latte-art-from-flow-to-flower",
         
           title: "Latte Art (From Flow to Flower)",
         
