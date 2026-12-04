@@ -130,19 +130,19 @@
 // Paw cursors are limited to precise hovering pointers; native cursors remain on touch devices.
 @media (hover: hover) and (pointer: fine) and (forced-colors: none) {
   body {
-    cursor: url("{{ '/assets/img/cursors/paw-default.png' | relative_url }}") 15 5, default;
+    cursor: url("{{ '/assets/img/cursors/paw-default.png' | relative_url }}?v=2") 22 8, default;
   }
 
   :is(p, h1, h2, h3, h4, h5, h6, li, blockquote, pre, code, figcaption, label) {
-    cursor: text;
+    cursor: url("{{ '/assets/img/cursors/paw-default.png' | relative_url }}?v=2") 22 8, text;
   }
 
   :is(a[href], button:not(:disabled), summary, [role="button"], input[type="button"]:not(:disabled), input[type="submit"]:not(:disabled), input[type="reset"]:not(:disabled), input[type="checkbox"]:not(:disabled), input[type="radio"]:not(:disabled), select:not(:disabled)) {
-    cursor: url("{{ '/assets/img/cursors/paw-hover.png' | relative_url }}") 15 5, pointer;
+    cursor: url("{{ '/assets/img/cursors/paw-hover.png' | relative_url }}?v=2") 22 8, pointer;
   }
 
   :is(a[href], button:not(:disabled), summary, [role="button"], input[type="button"]:not(:disabled), input[type="submit"]:not(:disabled), input[type="reset"]:not(:disabled), input[type="checkbox"]:not(:disabled), input[type="radio"]:not(:disabled), select:not(:disabled)):active {
-    cursor: url("{{ '/assets/img/cursors/paw-pressed.png' | relative_url }}") 15 7, pointer;
+    cursor: url("{{ '/assets/img/cursors/paw-pressed.png' | relative_url }}?v=2") 22 11, pointer;
   }
 
   :is(a[href], button, summary, [role="button"]) * {
