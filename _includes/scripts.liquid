@@ -304,7 +304,7 @@
   <script defer src="{{ '/assets/js/progress-bar.js' | relative_url | bust_file_cache }}" type="text/javascript"></script>
 {% endif %}
 
-{% if page.images %}
+{% if page.images or page.layout == "life-collection" %}
   <!-- Image Layouts -->
   {% if page.images.compare %}
     <script
@@ -322,7 +322,7 @@
       crossorigin="anonymous"
     ></script>
   {% endif %}
-  {% if page.images.photoswipe %}
+  {% if page.images.photoswipe or page.layout == "life-collection" %}
     <script defer src="{{ '/assets/js/photoswipe-setup.js' | relative_url }}" type="module"></script>
   {% endif %}
   {% if page.images.slider %}

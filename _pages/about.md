@@ -89,6 +89,6 @@ latest_posts:
   <div class="about-beyond-copy">
     <h2>Beyond Work</h2>
     <p>Outside of engineering, I enjoy photography, hiking, exploring new places, and spending time in nature. These moments help me stay curious, recharge, and bring fresh perspectives to my work.</p>
-    <a class="about-beyond-link" href="/photography/"><i class="fas fa-camera"></i>Photography</a>
+    <a class="about-beyond-link" href="/life/"><i class="fas fa-camera"></i>Life</a>
   </div>
 </section>

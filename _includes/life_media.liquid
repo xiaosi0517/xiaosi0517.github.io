@@ -1,0 +1,9 @@
+{% assign item = include.item %}
+{% if item.image %}{% include life_image.liquid item=item %}{% endif %}
+{% if item.video %}<video class="life-media-player" controls playsinline preload="metadata" aria-label="{{ item.title | default: 'Video' | escape }}"><source src="{{ item.video | relative_url }}">Your browser does not support video playback.</video>{% endif %}
+{% if item.audio %}<audio class="life-media-player" controls preload="metadata" aria-label="{{ item.title | default: 'Audio recording' | escape }}"><source src="{{ item.audio | relative_url }}">Your browser does not support audio playback.</audio>{% endif %}
+{% if item.title %}<h2>{{ item.title | escape }}</h2>{% endif %}
+{% if item.composer %}<p class="life-meta">{{ item.composer | escape }}</p>{% endif %}
+{% if item.caption %}<p>{{ item.caption | escape }}</p>{% endif %}
+{% if item.description %}{{ item.description | markdownify }}{% endif %}
+{% if item.related_url %}<p><a href="{{ item.related_url | relative_url }}">{{ item.related_label | default: 'Related blog post' | escape }}</a></p>{% endif %}

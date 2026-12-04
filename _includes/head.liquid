@@ -130,7 +130,7 @@
   >
 {% endif %}
 
-{% if page.images %}
+{% if page.images or page.layout == "life-collection" %}
   {% if page.images.compare %}
     <!-- Image comparison slider -->
     <link
@@ -151,7 +151,7 @@
       crossorigin="anonymous"
     >
   {% endif %}
-  {% if page.images.photoswipe %}
+  {% if page.images.photoswipe or page.layout == "life-collection" %}
     <!-- Photoswipe -->
     <link
       defer

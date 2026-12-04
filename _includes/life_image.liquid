@@ -1,0 +1,8 @@
+{% assign image = include.item %}
+{% if image.image %}
+  <div class="pswp-gallery life-image-gallery">
+    <a href="{{ image.image | relative_url }}"{% if image.width and image.height %} data-pswp-width="{{ image.width }}" data-pswp-height="{{ image.height }}"{% endif %} target="_blank" rel="noopener" aria-label="Enlarge {{ image.alt | default: image.title | default: 'image' | escape }}">
+      <img src="{{ image.image | relative_url }}" alt="{{ image.alt | default: image.title | default: '' | escape }}"{% if image.width and image.height %} width="{{ image.width }}" height="{{ image.height }}"{% endif %} loading="lazy" decoding="async">
+    </a>
+  </div>
+{% endif %}

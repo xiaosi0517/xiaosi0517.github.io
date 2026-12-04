@@ -1,0 +1,9 @@
+---
+layout: page
+images:
+  photoswipe: true
+---
+{% include life_back.liquid %}
+<div class="life-gallery">
+  {% for item in page.items %}<article class="life-gallery-item">{% include life_media.liquid item=item %}</article>{% endfor %}
+</div>

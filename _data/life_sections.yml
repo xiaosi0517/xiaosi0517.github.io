@@ -1,0 +1,20 @@
+- title: Photography
+  description: Capturing light, nature, and fleeting moments.
+  url: /photography/
+  cover: /assets/img/photography/highway1-2026-11-17-7704.png
+  alt: The California coast at dusk
+- title: Latte Art
+  description: A little milk, a little physics, and a lot of fun.
+  url: /life/latte-art/
+  cover: /assets/img/blog/latte-art/rosetta-latte.jpg
+  alt: A cup of latte art
+- title: Piano
+  description: Beautiful melodies and the science behind them.
+  url: /life/piano/
+  cover: /assets/img/blog/arpeggios/fade-away-sheet-music.jpg
+  alt: Piano sheet music
+- title: Reading
+  description: Ideas worth keeping and questions worth exploring.
+  url: /life/reading/
+  cover: /assets/img/photography/stanford-wisteria.png
+  alt: Wisteria in bloom

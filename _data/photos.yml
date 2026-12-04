@@ -1,4 +1,6 @@
 - image: december-2026-01.jpg
+  width: 1200
+  height: 1600
   location: Stanford Hills
   date: "2025.12"
 
@@ -6,6 +8,8 @@
   type: photo
 
 - image: december-2026-02.jpg
+  width: 1200
+  height: 1600
   location: Coyote Hills Regional Park
   date: "2025.12"
 
@@ -13,6 +17,8 @@
   type: photo
 
 - image: aurora-2023-11.jpg
+  width: 1800
+  height: 1350
   location: Aurora
   date: "2023.11"
 
@@ -21,6 +27,8 @@
   type: photo
 
 - image: fireworks-mountain-view-2025-07-04.jpg
+  width: 1800
+  height: 1590
   location: Mountain View
   date: "2025.07.04"
 
@@ -29,6 +37,8 @@
   type: photo
 
 - image: deer-yellowstone-2025-10.jpg
+  width: 1464
+  height: 1800
   location: Yellowstone
   date: "2025.10"
 
@@ -36,6 +46,8 @@
   type: photo
 
 - image: double-rainbow-menlo-park-2026-01-03.jpg
+  width: 1800
+  height: 1350
   location: Menlo Park
   date: "2026.01.03"
 
@@ -44,6 +56,8 @@
   type: photo
 
 - image: california-ocean.png
+  width: 1564
+  height: 3197
   location: California coast
   date: May 2025
 
@@ -51,6 +65,8 @@
   type: photo
 
 - image: california-ocean-4wallpaper.png
+  width: 1179
+  height: 2556
   location: California coast
   date: May 2025
 
@@ -58,6 +74,8 @@
   type: wallpaper
 
 - image: stanford-wisteria.png
+  width: 1920
+  height: 2880
   location: stanford
   date: June 2024
 
@@ -65,6 +83,8 @@
   type: photo
 
 - image: stanford-wisteria-4wallpaper.png
+  width: 1179
+  height: 2556
   location: stanford
   date: June 2024
 

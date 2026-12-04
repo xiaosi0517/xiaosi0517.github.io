@@ -1,21 +1,33 @@
 - photos:
     - image: 2026-12-01-7857.png
+      width: 1800
+      height: 2400
       alt: Peach-colored clouds above trees and a parking lot
       title: Painted Silence
       date: "2026.12.01"
     - image: 2026-12-01-7859.png
+      width: 1800
+      height: 2400
       alt: Tree silhouetted against a pink evening sky
       title: A Love Letter from the Sky
       date: "2026.12.01"
 - photos:
     - image: highway1-2026-11-17-7708.png
+      width: 1800
+      height: 2400
       alt: Sunset over the ocean from a coastal hillside near Highway 1
     - image: highway1-2026-11-17-7704.png
+      width: 2400
+      height: 1800
       alt: Rugged coastline and ocean under a cloudy sky near Highway 1
 - photos:
     - image: highway1-2026-11-17-7734.png
+      width: 1800
+      height: 2400
       alt: Waves reaching a sandy beach on a misty day near Highway 1
       title: The Sea in the Rain
       date: "2026.11.18"
     - image: highway1-2026-11-17-7713.png
+      width: 2400
+      height: 1800
       alt: Sunset on the horizon over the ocean near Highway 1
