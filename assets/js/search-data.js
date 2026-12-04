@@ -30,12 +30,12 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "nav-photography",
-          title: "Photography",
-          description: "A collection of my photography work.",
+        },{id: "nav-little-wonders",
+          title: "Little Wonders",
+          description: "Things I love, moments I capture, and ideas I explore.",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/photography/";
+            window.location.href = "/life/";
           },
         },{id: "post-arpeggios-the-flow-of-music",
         
