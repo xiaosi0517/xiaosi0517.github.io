@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 155" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui, sans-serif" role="img" aria-labelledby="title description">
+  <title id="title">What compounds over time</title>
+  <desc id="description">One illustrative curve rises for ability, trust, and relationships. A second falls for the relative weight of credentials.</desc>
+  <path d="M25 8 V128 H325" fill="none" stroke="#a4a99a" />
+  <path d="M26 26 C115 56 210 85 317 102" fill="none" stroke="#b29c80" stroke-width="2" />
+  <path d="M26 118 C130 111 235 79 317 16" fill="none" stroke="#7d946f" stroke-width="2.5" />
+  <text x="315" y="11" font-size="10" text-anchor="end" fill="#657b58">Ability · Trust · Relationships</text>
+  <text x="315" y="96" font-size="10" text-anchor="end" fill="#8b735d">Relative Weight of Credentials</text>
+  <text x="325" y="145" font-size="10" text-anchor="end" fill="#8b735d">Time</text>
+</svg>

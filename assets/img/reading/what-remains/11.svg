@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 200" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui, sans-serif" role="img" aria-labelledby="title description">
+  <title id="title">Not a vessel</title>
+  <desc id="description">A vessel holds fixed labels. Beside it, a growing network centers on an evolving self.</desc>
+  <path d="M32 48h91v17c-17 13-15 33-10 57s-15 22-35 22-41-6-35-22 7-44-11-57Z" stroke="#8b735d" fill="#e9dfd0" stroke-width="1.6"/>
+  <text x="78" y="81" font-size="10" fill="#343a32" text-anchor="middle">Degree</text>
+  <text x="78" y="101" font-size="10" fill="#343a32" text-anchor="middle">Profession</text>
+  <text x="78" y="121" font-size="10" fill="#343a32" text-anchor="middle">Title</text>
+  <path d="M234 95l-37-34 15-23m22 57 36-45 37 9m-73 36 52 8 28 29m-80-37-37 38 7 20m30-58 18 43" stroke="#52694a" fill="none" stroke-width="1.6"/>
+  <circle cx="197" cy="61" r="4" fill="#a4b496" stroke="none"/>
+  <circle cx="212" cy="38" r="4" fill="#a4b496" stroke="none"/>
+  <circle cx="270" cy="50" r="5" fill="#a4b496" stroke="none"/>
+  <circle cx="307" cy="59" r="4" fill="#a4b496" stroke="none"/>
+  <circle cx="286" cy="103" r="6" fill="#a4b496" stroke="none"/>
+  <circle cx="314" cy="132" r="4" fill="#a4b496" stroke="none"/>
+  <circle cx="252" cy="138" r="4" fill="#a4b496" stroke="none"/>
+  <circle cx="197" cy="133" r="5" fill="#a4b496" stroke="none"/>
+  <circle cx="204" cy="153" r="4" fill="#a4b496" stroke="none"/>
+  <circle cx="234" cy="95" r="16" fill="#dce4d4" stroke="#52694a"/>
+  <text x="234" y="99" font-size="10" fill="#343a32" text-anchor="middle">Self</text>
+  <text x="78" y="178" font-size="11" fill="#8b735d" text-anchor="middle">Fixed Identity</text>
+  <text x="245" y="178" font-size="11" fill="#52694a" text-anchor="middle">Evolving Capacities</text>
+</svg>

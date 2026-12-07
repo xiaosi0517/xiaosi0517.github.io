@@ -8,8 +8,25 @@ images:
 ---
 
 {% include life_back.liquid %}
+{% assign feature = site.data.life_reading | where: "featured", true | first %}
+{% if feature %}
+<section class="reading-feature" aria-labelledby="reading-feature-title">
+  <div class="reading-feature-art">
+    <img src="{{ feature.image | relative_url }}" alt="" width="340" height="245">
+  </div>
+  <div>
+    <p class="reading-kicker"><time datetime="{{ feature.datetime | escape }}">{{ feature.date | escape }}</time> · {{ feature.format | escape }}</p>
+    <h2 id="reading-feature-title"><a href="{{ feature.url | relative_url }}">{{ feature.title | escape }}</a></h2>
+    <p class="reading-feature-subtitle">{{ feature.subtitle | escape }}</p>
+    <p lang="zh-Hans">{{ feature.excerpt | escape }}</p>
+    <a class="reading-feature-link" href="{{ feature.url | relative_url }}">Read the visual essay <span aria-hidden="true">→</span></a>
+  </div>
+</section>
+{% endif %}
+
 <div class="life-reading">
   {% for book in site.data.life_reading %}
+    {% if feature and book.url == feature.url %}{% continue %}{% endif %}
     <article class="life-entry">
       {% if book.image %}{% include life_image.liquid item=book %}{% endif %}
       {% if book.title %}<h2>{{ book.title | escape }}</h2>{% endif %}

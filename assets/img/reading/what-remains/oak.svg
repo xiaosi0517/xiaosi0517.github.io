@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 245" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui, sans-serif" role="img" aria-labelledby="title description">
+  <title id="title">A rooted oak</title>
+  <desc id="description">A mature oak with spreading branches and visible roots in the wind.</desc>
+  <g fill="#a3b296" fill-opacity=".25" stroke="#819374" stroke-width="1.1">
+  <ellipse cx="111" cy="91" rx="61" ry="45" />
+  <ellipse cx="166" cy="59" rx="49" ry="44" />
+  <ellipse cx="222" cy="79" rx="58" ry="49" />
+  <ellipse cx="245" cy="119" rx="49" ry="36" />
+  <ellipse cx="151" cy="118" rx="64" ry="40" />
+  </g>
+  <g stroke="#6d8061" stroke-linecap="round" fill="none">
+  <path d="M170 185 Q163 135 170 78 M168 145 L104 100 M168 125 L225 74 M169 112 L148 55 M169 157 L248 114" stroke-width="5" />
+  <path d="M170 185 L84 211 M170 185 L129 230 M170 185 L166 237 M170 185 L210 230 M170 185 L272 214 M123 199 L99 226 M219 200 L246 231" stroke-width="2.5" />
+  <path d="M53 185 Q170 179 289 185" stroke-width="1" />
+  </g>
+  <g stroke="#aaa99a" fill="none" stroke-width="1.4">
+  <path d="M10 72 Q39 65 62 72 M18 86 H56 M274 145 Q304 140 331 145 M285 155 H327" />
+  </g>
+</svg>

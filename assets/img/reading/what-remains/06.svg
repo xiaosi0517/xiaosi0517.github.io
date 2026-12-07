@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 200" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui, sans-serif" role="img" aria-labelledby="title description">
+  <title id="title">Expanding the internal map</title>
+  <desc id="description">A proximate peer connects a familiar set of possibilities to a wider network.</desc>
+  <path d="M58 94l25-40 35 35-35 40-25-35h60m-35-40v75" stroke="#a4b496" fill="none" stroke-width="1.6"/>
+  <circle cx="58" cy="94" r="6" fill="#dce4d4" stroke="#52694a"/>
+  <circle cx="83" cy="54" r="5" fill="#dce4d4" stroke="#52694a"/>
+  <circle cx="118" cy="89" r="5" fill="#dce4d4" stroke="#52694a"/>
+  <circle cx="83" cy="129" r="5" fill="#dce4d4" stroke="#52694a"/>
+  <path d="M179 94l23-42 25 36-24 44-24-38h79l25-45 27 28-15 49-37-32-55 38m24-44 56-39 12 77" stroke="#a4b496" fill="none" stroke-width="1.6"/>
+  <path d="M179 94h79l25-45 27 28" stroke="#52694a" fill="none" stroke-width="2.5"/>
+  <circle cx="179" cy="94" r="5" fill="#dce4d4" stroke="#52694a"/>
+  <circle cx="202" cy="52" r="4" fill="#dce4d4" stroke="#52694a"/>
+  <circle cx="227" cy="88" r="4" fill="#dce4d4" stroke="#52694a"/>
+  <circle cx="203" cy="132" r="4" fill="#dce4d4" stroke="#52694a"/>
+  <circle cx="283" cy="49" r="5" fill="#dce4d4" stroke="#52694a"/>
+  <circle cx="310" cy="77" r="5" fill="#dce4d4" stroke="#52694a"/>
+  <circle cx="295" cy="126" r="5" fill="#dce4d4" stroke="#52694a"/>
+  <circle cx="258" cy="94" r="7" fill="#c9b88e" stroke="#8b735d"/>
+  <text x="88" y="163" font-size="12" fill="#343a32" text-anchor="middle">Known possibilities</text>
+  <text x="244" y="163" font-size="12" fill="#343a32" text-anchor="middle">Expanded possibilities</text>
+  <text x="258" y="115" font-size="10" fill="#343a32" text-anchor="middle">Proximate peer</text>
+  <path d="M133 93H166m-6 -5 6 5-6 5" stroke="#52694a" fill="none" stroke-width="1.6"/>
+</svg>

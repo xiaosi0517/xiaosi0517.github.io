@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 200" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui, sans-serif" role="img" aria-labelledby="title description">
+  <title id="title">Meeting minds</title>
+  <desc id="description">The overlap between two worlds is shared ground for a conversation between equals.</desc>
+  <circle cx="119" cy="90" r="76" fill="#a6b79a" fill-opacity=".28" stroke="#8a9d7e" />
+  <circle cx="221" cy="90" r="76" fill="#b9ad93" fill-opacity=".28" stroke="#ab9f85" />
+  <text x="91" y="58" font-size="12" text-anchor="middle" fill="#657a59">My World</text>
+  <text x="250" y="58" font-size="12" text-anchor="middle" fill="#8c7d65">Your World</text>
+  <text x="90" y="88" font-size="10" text-anchor="middle" fill="#657a59">Knowledge</text>
+  <text x="90" y="105" font-size="10" text-anchor="middle" fill="#657a59">Experience</text>
+  <text x="90" y="122" font-size="10" text-anchor="middle" fill="#657a59">Perspective</text>
+  <text x="251" y="88" font-size="10" text-anchor="middle" fill="#8c7d65">Knowledge</text>
+  <text x="251" y="105" font-size="10" text-anchor="middle" fill="#8c7d65">Experience</text>
+  <text x="251" y="122" font-size="10" text-anchor="middle" fill="#8c7d65">Perspective</text>
+  <text x="170" y="87" font-size="10" text-anchor="middle" fill="#5c6e50">Shared</text>
+  <text x="170" y="101" font-size="10" text-anchor="middle" fill="#5c6e50">Ground</text>
+  <text x="170" y="188" font-size="12" text-anchor="middle" fill="#52694a">Different experience. Equal dignity.</text>
+</svg>

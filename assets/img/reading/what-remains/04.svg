@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 200" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui, sans-serif" role="img" aria-labelledby="title description">
+  <title id="title">No destination, no favorable wind</title>
+  <desc id="description">Wind crosses a small sailboat as a dotted path leads to a marked destination.</desc>
+  <path d="M15 48q28-12 72-3M29 62q24-7 58-2M18 131q71-9 145 0t158 0M26 151q79-8 172 0t125-1M30 168h62m61 0h43m60 0h48" stroke="#a4b496" fill="none" stroke-width="1.6"/>
+  <path d="M100 115h62l-13 13h-39ZM131 53v60m0-57-28 51h26m5-39 23 40h-22" stroke="#52694a" fill="#dce4d4" stroke-width="1.6"/>
+  <path d="M164 116Q218 106 269 118" stroke="#8b735d" fill="none" stroke-dasharray="3 6"/>
+  <path d="M273 128V52l30 10-30 11" stroke="#52694a" fill="#c9b88e" stroke-width="1.6"/>
+  <text x="276" y="41" font-size="12" fill="#343a32" text-anchor="middle">Destination</text>
+</svg>

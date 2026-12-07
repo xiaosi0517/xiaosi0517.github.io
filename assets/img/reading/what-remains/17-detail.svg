@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 200" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui, sans-serif" role="img" aria-labelledby="title description">
+  <title id="title">Addition and subtraction</title>
+  <desc id="description">Building blocks add to available choices. Fading concentric rings reveal a stable center.</desc>
+  <rect x="35" y="128" width="92" height="18" rx="2" fill="#a4b496" stroke="#52694a"/>
+  <rect x="43" y="106" width="76" height="18" rx="2" fill="#dce4d4" stroke="#52694a"/>
+  <rect x="51" y="84" width="60" height="18" rx="2" fill="#a4b496" stroke="#52694a"/>
+  <rect x="59" y="62" width="44" height="18" rx="2" fill="#dce4d4" stroke="#52694a"/>
+  <circle cx="250" cy="98" r="53" fill="none" stroke="#d6d3c9"/>
+  <circle cx="250" cy="98" r="41" fill="none" stroke="#a4b496"/>
+  <circle cx="250" cy="98" r="28" fill="none" stroke="#52694a"/>
+  <circle cx="250" cy="98" r="10" fill="#52694a" stroke="#52694a"/>
+  <path d="M165 36v112" stroke="#d6d3c9" fill="none" stroke-width="1.6"/>
+  <text x="81" y="170" font-size="13" fill="#52694a" text-anchor="middle">Addition</text>
+  <text x="81" y="188" font-size="9" fill="#343a32" text-anchor="middle">Reduce external constraints</text>
+  <text x="250" y="170" font-size="13" fill="#52694a" text-anchor="middle">Subtraction</text>
+  <text x="250" y="188" font-size="9" fill="#343a32" text-anchor="middle">Reduce internal constraints</text>
+</svg>

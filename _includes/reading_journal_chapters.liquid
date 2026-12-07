@@ -1,0 +1,7 @@
+<nav class="journal-chapter-nav" aria-label="Chapters">
+  <ol>
+    {% for chapter in include.chapters %}
+      <li><a href="#{{ include.prefix }}{{ chapter.id }}"><span class="reading-kicker">{{ chapter.numeral }}</span> {{ chapter.title | escape }}</a></li>
+    {% endfor %}
+  </ol>
+</nav>

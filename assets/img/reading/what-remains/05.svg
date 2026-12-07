@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 200" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui, sans-serif" role="img" aria-labelledby="title description">
+  <title id="title">Exploration opens possibilities</title>
+  <desc id="description">Branches from the present lead to art, music, science, reading, people, and nature. One route leads to a new idea.</desc>
+  <path d="M75 100C111 100 106 28 163 28M75 100c55 0 46-47 98-47M75 100c60 0 62-24 115-24M75 100c65 0 57 30 113 30M75 100c60 0 46 57 99 57M75 100c47 0 35 81 88 81" stroke="#a4b496" fill="none" stroke-width="1.6"/>
+  <path d="M75 100C143 100 155 105 210 105s70-41 103-41" stroke="#52694a" fill="none" stroke-width="3"/>
+  <circle cx="74" cy="100" r="6" fill="#52694a" stroke="#52694a"/>
+  <circle cx="163" cy="28" r="3" fill="#a4b496" stroke="none"/>
+  <circle cx="173" cy="53" r="3" fill="#a4b496" stroke="none"/>
+  <circle cx="190" cy="76" r="3" fill="#a4b496" stroke="none"/>
+  <circle cx="188" cy="130" r="3" fill="#a4b496" stroke="none"/>
+  <circle cx="174" cy="157" r="3" fill="#a4b496" stroke="none"/>
+  <circle cx="163" cy="181" r="3" fill="#a4b496" stroke="none"/>
+  <circle cx="313" cy="64" r="4" fill="#52694a" stroke="#52694a"/>
+  <text x="31" y="104" font-size="10" fill="#343a32" text-anchor="middle">Where I Am</text>
+  <text x="177" y="32" font-size="11" fill="#343a32" text-anchor="start">Art</text>
+  <text x="187" y="57" font-size="11" fill="#343a32" text-anchor="start">Music</text>
+  <text x="203" y="80" font-size="11" fill="#343a32" text-anchor="start">Science</text>
+  <text x="202" y="134" font-size="11" fill="#343a32" text-anchor="start">Reading</text>
+  <text x="187" y="161" font-size="11" fill="#343a32" text-anchor="start">People</text>
+  <text x="176" y="184" font-size="11" fill="#343a32" text-anchor="start">Nature</text>
+  <text x="313" y="49" font-size="11" fill="#343a32" text-anchor="middle">New Ideas</text>
+</svg>

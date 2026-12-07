@@ -1,0 +1,139 @@
+---
+layout: default
+title: What Remains When the World Changes
+description: On attention, human capacities, and the pursuit of inner freedom.
+permalink: /life/reading/what-remains-when-the-world-changes/
+serve_og_meta: true
+og_type: article
+---
+
+{% assign feature = site.data.life_reading | where: "url", page.permalink | first %}
+{% assign chapters = site.data.reading_journal %}
+{% assign reflections = chapters | map: "reflections" %}
+{% assign art_path = "/assets/img/reading/what-remains/" %}
+<article class="reading-journal">
+  <header class="journal-hero">
+    <div class="journal-hero-copy">
+      <nav class="reading-kicker journal-breadcrumb" aria-label="Breadcrumb">
+        <a href="{{ '/life/' | relative_url }}">Life</a><span aria-hidden="true">/</span>
+        <a href="{{ '/life/reading/' | relative_url }}">Reading</a><span aria-hidden="true">/</span>
+        <span>Book Reflections</span>
+      </nav>
+      <h1>{{ page.title | escape }}</h1>
+      <p class="journal-subtitle">{{ page.description | escape }}</p>
+      <p class="reading-kicker journal-byline">Xiaosi Zhang <span aria-hidden="true">·</span> <time datetime="{{ feature.datetime | escape }}">{{ feature.date | escape }}</time></p>
+      <blockquote class="journal-epigraph">
+        <p>“Nothing is at last sacred but the integrity of your own mind.”</p>
+        <cite>Ralph Waldo Emerson, <a href="https://emersoncentral.com/texts/essays-first-series/self-reliance/">Self-Reliance</a></cite>
+      </blockquote>
+    </div>
+    <img class="journal-oak" src="{{ feature.image | relative_url }}" width="340" height="245" alt="Oak tree with a broad canopy, visible roots, and lines of wind">
+  </header>
+
+  <nav class="journal-modes" aria-label="Reading modes">
+    <a href="#visual-atlas">Visual Atlas</a>
+    <a href="#complete-essay">Complete Essay</a>
+    <a href="#original-notes">Original Reading Notes</a>
+  </nav>
+
+  <section class="journal-mode journal-atlas" id="visual-atlas" aria-labelledby="atlas-title">
+    <header class="journal-section-heading">
+      <h2 id="atlas-title">An Atlas of Ideas</h2>
+      <p lang="zh-Hans">在一个不断变化的世界中，什么东西值得我们用有限的一生去培养？</p>
+    </header>
+    {% include reading_journal_chapters.liquid chapters=chapters prefix="atlas-" %}
+    {% for chapter in chapters %}
+      <section class="journal-atlas-chapter" id="atlas-{{ chapter.id }}" aria-labelledby="atlas-title-{{ chapter.id }}">
+        <header class="journal-chapter-heading">
+          <p class="reading-kicker">Part {{ chapter.numeral }}</p>
+          <h3 id="atlas-title-{{ chapter.id }}">{{ chapter.title | escape }}</h3>
+          <p lang="zh-Hans">{{ chapter.subtitle | escape }}</p>
+        </header>
+        <ul class="journal-atlas-reflections">
+          {% for reflection in chapter.reflections %}
+            <li>
+              <a class="journal-atlas-link" href="#{{ reflection.id }}">
+                <img src="{{ reflection.figures.first.file | prepend: art_path | relative_url }}" alt="" width="340" height="200" loading="lazy" decoding="async">
+                <div>
+                  <p class="reading-kicker">{{ reflection.number }} <span aria-hidden="true">/</span> {{ reflection.category | escape }}</p>
+                  <h4>{{ reflection.title | escape }}</h4>
+                  <p lang="zh-Hans">{{ reflection.lede | escape }}</p>
+                </div>
+                <span class="journal-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+          {% endfor %}
+        </ul>
+      </section>
+    {% endfor %}
+    <p class="journal-end-link"><a href="#complete-essay">Read the complete essay →</a></p>
+  </section>
+
+  <section class="journal-mode journal-essay" id="complete-essay" aria-labelledby="essay-title">
+    <header class="journal-section-heading">
+      <h2 id="essay-title">Complete Essay</h2>
+    </header>
+    {% include reading_journal_chapters.liquid chapters=chapters prefix="essay-" %}
+    <div class="journal-prose" lang="zh-Hans">
+      <p>我读的是 Stephen Liang Liu 的 <cite lang="en">Drip Irrigation of the Soul: Raising a Whole Person, Drop by Drop</cite>。书里关于教育的问题，让我重新想起自己在工作、学习和与人相处时遇到的选择。在一个不断变化的世界中，什么东西值得我们用有限的一生去培养？</p>
+      <p>以下是我的阅读感悟。英文标题和概念图是这篇手记的编辑与设计，文中明确注明出处的引文保留原文。</p>
+    </div>
+    {% for chapter in chapters %}
+      {% assign chapter_index = forloop.index0 %}
+      <section class="journal-essay-chapter" id="essay-{{ chapter.id }}" aria-labelledby="essay-title-{{ chapter.id }}">
+        <header class="journal-chapter-heading">
+          <p class="reading-kicker">Part {{ chapter.numeral }}</p>
+          <h3 id="essay-title-{{ chapter.id }}">{{ chapter.title | escape }}</h3>
+          <p lang="zh-Hans">{{ chapter.subtitle | escape }}</p>
+        </header>
+        {% for reflection in chapter.reflections %}
+          {% assign previous = nil %}
+          {% assign following = nil %}
+          {% if forloop.first %}
+            {% unless chapter_index == 0 %}
+              {% assign adjacent = chapter_index | minus: 1 %}
+              {% assign previous = reflections[adjacent] | last %}
+            {% endunless %}
+          {% else %}
+            {% assign adjacent = forloop.index0 | minus: 1 %}
+            {% assign previous = chapter.reflections[adjacent] %}
+          {% endif %}
+          {% if forloop.last %}
+            {% assign adjacent = chapter_index | plus: 1 %}
+            {% assign following = reflections[adjacent] | first %}
+          {% else %}
+            {% assign following = chapter.reflections[forloop.index] %}
+          {% endif %}
+          <section class="journal-reflection" id="{{ reflection.id }}" aria-labelledby="title-{{ reflection.id }}">
+            <header>
+              <p class="reading-kicker">{{ reflection.number }} <span aria-hidden="true">/</span> {{ reflection.category | escape }}</p>
+              <h4 id="title-{{ reflection.id }}">{{ reflection.title | escape }}</h4>
+              <p class="journal-lede" lang="zh-Hans">{{ reflection.lede | escape }}</p>
+            </header>
+            <div class="journal-figures{% if reflection.figures.size > 1 %} journal-figures-pair{% endif %}">
+              {% for figure in reflection.figures %}
+                <figure>
+                  <img src="{{ figure.file | prepend: art_path | relative_url }}" alt="{{ figure.description | escape }}" lang="zh-Hans" width="340" height="200" loading="lazy" decoding="async">
+                  {% if figure.caption %}<figcaption lang="zh-Hans">{{ figure.caption | escape }}</figcaption>{% endif %}
+                </figure>
+              {% endfor %}
+            </div>
+            <div class="journal-prose" lang="zh-Hans">{{ reflection.text | markdownify }}</div>
+            <nav class="journal-adjacent" aria-label="Around reflection {{ reflection.number }}">
+              {% if previous %}<a href="#{{ previous.id }}">← {{ previous.title | escape }}</a>{% endif %}
+              {% if following %}<a href="#{{ following.id }}">{{ following.title | escape }} →</a>{% endif %}
+            </nav>
+          </section>
+        {% endfor %}
+      </section>
+    {% endfor %}
+    <p class="journal-end-link"><a href="#visual-atlas">Back to the atlas ↑</a></p>
+  </section>
+
+  <section class="journal-mode journal-notes" id="original-notes" aria-labelledby="notes-title">
+    <header class="journal-section-heading">
+      <h2 id="notes-title">Original Reading Notes</h2>
+      <p>The original bilingual reading notes are private.</p>
+    </header>
+  </section>
+</article>

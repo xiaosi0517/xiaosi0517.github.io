@@ -1,0 +1,419 @@
+- numeral: I
+  id: the-allocation-of-life
+  title: "The Allocation of Life"
+  subtitle: "有限生命的资源分配"
+  reflections:
+    - number: "01"
+      id: the-scarcity-of-attention
+      category: "SCARCITY"
+      title: "The Scarcity of Attention"
+      lede: "比时间更加稀缺的是注意力。"
+      figures:
+        - file: 01.svg
+          description: "一只时钟标出每天的二十四小时。一条漏斗将许多输入收束成少量可以专注的事。"
+      text: |
+        人的时间无法延长，每个人每天都只有二十四个小时，而真正能够集中注意力、进行深度思考的时间更加有限。
+
+        即使拥有更多财富，也无法购买无限的注意力。资源越丰富，反而越需要学会克制，避免把自己淹没在过多的选择之中。
+
+        **Scarcity**
+
+        资源总是有限的
+
+        **Opportunity Cost**
+
+        每个选择都有代价
+
+        **Diminishing Returns**
+
+        更多未必更好
+
+        我想更有意识地安排时间和注意力，尽量减少重复性的工作，把能够专注的时段留给真正重要的事。
+
+        *不要把最重要的成长交付给运气。*
+    - number: "02"
+      id: the-ledger-of-disorder
+      category: "ENERGY"
+      title: "The Ledger of Disorder"
+      lede: "忙碌并不一定意味着积累。"
+      figures:
+        - file: 02.svg
+          description: "反复出现的混乱形成循环，长期建设则像积木一样逐层累积。"
+      text: |
+        > “Busyness is the most respectable form of waste there is, because it wears the face of progress.”
+        >
+        > 记于阅读笔记
+
+        人每天的大部分精力，有可能都消耗在处理明天还会重新出现的混乱中，而没有多少精力用于建立真正能够留存的东西。
+
+        重复性的工作、无意义的争论、他人的情绪，以及反复的自我怀疑，都可能消耗大量精神心力。
+
+        我希望做好自己应该做的部分，不过度承担别人的责任，并将剩余的心力用于构建长期的东西。
+
+        在合作中，这意味着把资料写清楚，也给别人自己阅读、尝试和提出具体问题的空间。做到自己能负责的部分，就可以把注意力收回来。
+
+        **How much of today will still matter tomorrow?**
+    - number: "03"
+      id: the-five-questions-of-drip
+      category: "PRECISION"
+      title: "The Five Questions of Drip"
+      lede: "有限的水，应该滴在最重要的根上。"
+      figures:
+        - file: 03.svg
+          description: "一滴水落在被选中的树根上。"
+        - file: 03-detail.svg
+          description: "曲线随着投入增加逐渐变缓，图中标记了一个示意性的 80% 参考点。"
+          caption: "边际收益递减概念图。80% 是笔记中的思考原则，并非适用于所有任务的固定阈值。"
+      text: |
+        1. **What capacity?** 究竟在培养哪一种具体的能力？
+        2. **Substance or decoration?** 它支撑长期发展，还是仅仅装饰履历、满足外部评价？
+        3. **Marginal return?** 继续投入还能产生多少收益？
+        4. **The most precise method?** 这是最合适的培养方式吗？是否购买了大量不必要的附加资源？
+        5. **What is displaced?** 这一投入挤占了什么？哪些其他能力因此无法得到发展？
+
+        如果一项能力已经达到当前需要的水平，再投入的时间可能带来更少的改善。我会把笔记里的 80% 当作提醒，问自己该继续深挖，还是把时间分给另一项能力。
+
+        教育如此，个人成长也是如此。真正重要的不是投入了多少，而是投入是否准确地抵达了需要发展的能力。
+- numeral: II
+  id: finding-a-direction
+  title: "Finding a Direction"
+  subtitle: "方向与世界的可能性"
+  reflections:
+    - number: "04"
+      id: no-destination-no-favorable-wind
+      category: "DIRECTION"
+      title: "No Destination, No Favorable Wind"
+      lede: "没有目的地，也就不存在顺风。"
+      figures:
+        - file: 04.svg
+          description: "风吹过帆船，航线指向远处的目的地。"
+        - file: 04-detail.svg
+          description: "从目的地反推所需能力，再设计路径。"
+      text: |
+        当一个人不知道自己的方向时，就很容易被别人的选择、社会趋势和外界评价不断牵引。
+
+        我很喜欢书中逆向思考的方法（Invert the Question）：先明确自己想要抵达的地方，再反推需要具备的能力，最后设计实现路径。
+
+        这是雅可比（Carl Gustav Jacob Jacobi）的逆向思考给我的启发。目标越具体，越容易看清自己缺少什么，以及下一步能做什么。
+
+        **Destination**
+
+        明确目标
+
+        **Capacities**
+
+        反推能力
+
+        **Path**
+
+        设计路径
+
+        *A blurry wish, read backward, is still a blur.*
+    - number: "05"
+      id: exploration-opens-possibilities
+      category: "EXPLORATION"
+      title: "Exploration Opens Possibilities"
+      lede: "方向并不总是通过思考获得，也需要与世界碰撞。"
+      figures:
+        - file: 05.svg
+          description: "从现在的位置出发，艺术、音乐、科学、阅读、人和自然的路径相互交汇。"
+      text: |
+        兴趣和正确的路径，往往需要通过不断尝试才能发现。不同领域之间的碰撞，有时会产生非常有意思的新理解。
+
+        我不希望过早地将自己限定在一个已知的领域里。学习音乐、摄影、阅读、科学，或者与不同的人交流，都可能改变我原本对世界的认识。
+
+        在自然中观察，或是试着用摄影去看熟悉的地方，也能让我注意到以前没有留意的东西。
+
+        *Exploration reveals possibilities. Direction helps us choose among them.*
+    - number: "06"
+      id: expanding-the-internal-map
+      category: "THE PROXIMATE PEER"
+      title: "Expanding the Internal Map"
+      lede: "有些人让你第一次相信，某条道路对自己也是开放的。"
+      figures:
+        - file: 06.svg
+          description: "一个近在身边的同伴连接了原本互不相通的路径，拓展了内部地图。"
+      text: |
+        Internal Map，是一个人对社会如何运行、机会如何产生，以及自己能够成为什么样的人的内部认知。
+
+        我把这样的人理解为 *The Proximate Peer*。他们的经历离我足够近，让一条原本只属于想象的路第一次显得可以走。
+
+        随着职业和人生的发展，许多机会越来越依赖人与人之间的关系、信任和合作，而不仅仅是考试成绩和证书。
+
+        与世界建立更多真实的联系，可以不断修正和拓展这张内部地图。
+
+        **原始笔记**
+
+        真正的成长，不只是说往头脑里面添加了多少知识，而是不断更新自己理解世界的方式，以及自己在这个世界可以成为什么样的人的想象。
+    - number: "07"
+      id: meeting-minds-not-titles
+      category: "HUMAN CONNECTION"
+      title: "Meeting Minds, Not Titles"
+      lede: "人与人之间的交流，不必建立在仰视与证明之上。"
+      figures:
+        - file: 07.svg
+          description: "两个人各自的知识、经历与视角有一部分重合，成为可以交流的共同点。"
+        - file: 07-detail.svg
+          description: "六个可以开启对话的角度。"
+      text: |
+        每个人都是自己过去经历的组成：家庭、书籍、老师、朋友、生活环境，以及做过的选择。
+
+        对方的专业知识和社会阅历可能远胜于我，但在我熟悉的领域，我也可能拥有对方不了解的知识。
+
+        面对权威，不需要仰视，也不需要急于证明自己。找到彼此理解世界的不同维度，进行平等的交流。
+
+        **Background · Career · Lifestyle · Interests · Perspective · Aspiration**
+
+        从对方的成长背景、职业、日常生活、兴趣、看问题的方式，或者对未来的期待聊起，都可能找到自然的交集。
+
+        *Different experience. Equal dignity.*
+
+        主动建立关系的意义，不只是扩大人脉，而是通过另一个人的视角，看见自己原本看不见的世界。
+- numeral: III
+  id: what-remains-valuable
+  title: "What Remains Valuable"
+  subtitle: "变化中真正持久的价值"
+  reflections:
+    - number: "08"
+      id: the-operating-system-of-life
+      category: "FOUNDATIONAL CAPACITIES"
+      title: "The Operating System of Life"
+      lede: "应用不断更替，底层能力持续积累。"
+      figures:
+        - file: 08.svg
+          description: "工具、技能、学历和头衔在应用层，可迁移的能力在操作系统层，身体、经验与内在稳定是根基。"
+      text: |
+        具体的知识就像 App，随时可能被淘汰、替换或者升级。但人生的操作系统，是那些能够跨越职业、技术与时代变化的底层能力。
+
+        **Rigor and Thoroughness · Independent Judgment · Transferability · Composure · Human Understanding · Self-directed Learning · Problem Solving · Creativity · Social Insight · The Nerve to Approach a Frontier**
+
+        把混乱的事实梳理成一条清晰的推理线，在压力下形成判断、也愿意重新拆解它，读懂一屋子陌生人的反应，在当众受到挑衅时保持镇定，以及把一个领域的能力带到另一个领域，都是我想长期培养的能力。
+
+        *Build the system, not just the applications.*
+    - number: "09"
+      id: reprogramming-the-default-settings
+      category: "SYSTEMS THINKING"
+      title: "Reprogramming the Default Settings"
+      lede: "一个没有 Bug 的系统，也可能一直运行在错误的方向上。"
+      figures:
+        - file: 09.svg
+          description: "两条反馈回路对比旧的输入、程序与结果，以及改变之后的输入、程序与结果。"
+      text: |
+        如果一个系统能够稳定运行，即使它没有朝着好的方向发展，也可能不断重复同样的行为模式。
+
+        人也是如此。如果想改变长期的结果，仅仅要求自己更加努力可能是不够的，还需要改变系统的输入和内部运行方式。
+
+        **Change the Input**
+
+        环境、书籍、朋友、信息、经历，以及自己接触的世界。
+
+        **Change the Program**
+
+        思维框架、判断标准、行为习惯、情绪反应和默认设置。
+
+        主动选择一个健康的环境，也是在主动改变自己的系统输入。这是我对环境与“风水”的一种理解。
+    - number: "10"
+      id: from-execution-to-creation
+      category: "THE GENERATION SOURCE"
+      title: "From Execution to Creation"
+      lede: "从应用层走向创作层，更靠近知识的源头。"
+      figures:
+        - file: 10.svg
+          description: "从执行到理解，再到创作，逐渐靠近知识的源头。"
+        - file: 10-detail.svg
+          description: "三段原创的乐谱示意，从照谱演奏，到认识乐句之间的关系，再到自己写下一段旋律。"
+      text: |
+        随着技术发展，传统执行层的价值在许多领域受到越来越大的挤压。因此，我希望自己能够不断向知识的源头移动。
+
+        真正理解一个知识，不只是知道如何使用它，还应该理解它为什么存在、适用的边界在哪里，以及如何迁移它、创造新的东西。
+
+        **Playing → Understanding → Composing**
+
+        钢琴就是一个很有意思的例子。从按照乐谱演奏，到理解和弦、旋律、节奏与情绪表达，再到自己创作音乐，是不断靠近知识源头的过程。
+
+        **If technology becomes 10× more powerful, will what I possess become more valuable or less valuable?**
+
+        这是我想持续问自己的一个问题。
+    - number: "11"
+      id: not-a-vessel
+      category: "IDENTITY"
+      title: "Not a Vessel"
+      lede: "君子不器。"
+      figures:
+        - file: 11.svg
+          description: "一边是由学历、职业和头衔定义的容器，另一边是仍在向外生长的能力网络。"
+      text: |
+        人不应该被某个专业、学历、职业或者社会标签永久定义。
+
+        如果一个人的价值完全绑定在某种特定技术、职位或者现有社会结构上，一旦环境改变，原有的优势就可能随之贬值。
+
+        我希望依靠自己持续成长、思考、判断与创造的能力来建立价值，而不是依靠过去的身份和成就。
+
+        对我而言，人生是一个持续学习和成长的过程。职业身份可以改变，但真正建立起来的能力，可以被带到新的领域。
+    - number: "12"
+      id: the-gilded-casket-and-the-pearl
+      category: "SUBSTANCE"
+      title: "The Gilded Casket and the Pearl"
+      lede: "镀金的匣子与真正的珍珠。"
+      figures:
+        - file: 12.svg
+          description: "镀金匣子象征声望，其中的珍珠象征能力、信任和关系。"
+        - file: 12-detail.svg
+          description: "一条曲线显示学历标签的相对分量变小，另一条显示能力、信任和关系随时间积累。"
+          caption: "概念示意图，不代表实际学历回报率或必然的成长轨迹。"
+      text: |
+        **Prestige ≠ Ability ≠ Wealth**
+
+        镀金的匣子代表名校的声望与外在包装，珍珠则代表其中真正有价值的东西：能力、信任、人际关系，以及对世界更深刻的理解。
+
+        学历可以打开一些门，但随着职业经历增加，它作为身份标签的相对重要性可能逐渐下降。与此同时，专业能力、信誉和长期建立的关系可以持续积累。
+
+        *The label depreciates; ability and the circle compound.*
+    - number: "13"
+      id: what-cannot-be-easily-measured
+      category: "INVISIBLE GROWTH"
+      title: "What Cannot Be Easily Measured"
+      lede: "真正重要的成长，往往发生在看不见的地方。"
+      figures:
+        - file: 13.svg
+          description: "水面上是看得见的成果，水面下是经过长时间发展的判断力、冷静和勇气。"
+      text: |
+        真正重要的能力很难量化，反馈周期也往往很长。装饰性的成果则更容易测量、更容易展示，也更容易给人带来即时的成就感。
+
+        这使得人很容易将大量资源投入那些能够被别人看见的成果，而忽略了成果背后真正的生成能力。
+
+        **What We Can Give**
+
+        财富、资源、机会、工具、知识。
+
+        **What We Can Cultivate**
+
+        待人的方式、冷静、判断力、勇气、独立性。
+
+        物质资源的长期传承并不容易，而待人的方式、面对困难时的镇定，以及如何独立判断，可以通过言传身教慢慢传递。
+
+        美好的品质也具有复利效应，但它们需要时间、实践和真实的经历。
+- numeral: IV
+  id: cultivating-the-self
+  title: "Cultivating the Self"
+  subtitle: "内在秩序与人格的建立"
+  reflections:
+    - number: "14"
+      id: an-inner-center-of-gravity
+      category: "INNER STABILITY"
+      title: "An Inner Center of Gravity"
+      lede: "由外部判断转向内部认可。"
+      figures:
+        - file: 14.svg
+          description: "来自外界的反馈围绕内在重心运动，重心依然有自己的位置。"
+      text: |
+        我理解的高熵状态，是注意力分散、内部混乱，并且很容易受到外界情绪和评价的干扰。
+
+        一个人如果需要不断从外界获得认可来确认自己的价值，就很难真正掌握自己的精神心力。
+
+        我希望慢慢建立一个更加稳定的内部评价体系。能够接受外界反馈，却不必将别人的判断直接转换成对自己的判断。
+
+        *What do I think, before asking what others think?*
+    - number: "15"
+      id: what-the-journey-leaves-within-us
+      category: "PROCESS"
+      title: "What the Journey Leaves Within Us"
+      lede: "过程比结果更加能够稳定一个人。"
+      figures:
+        - file: 15.svg
+          description: "通往结果的路上，理解、判断与勇气一步一步累积。"
+      text: |
+        结果可能因为外部环境、运气或者别人的决定而改变，但过程中建立起来的能力，是自己真正拥有的东西。
+
+        我希望从单纯追求结果，逐渐转向关注过程本身：我是否作出了独立的判断？是否真正理解了问题？是否比以前更加稳定、勇敢和有能力？
+
+        **真正沉淀在灵魂里面的、无法被别人夺走的，是你走过这条路的方式。**
+    - number: "16"
+      id: five-branches-one-root
+      category: "FORGING THE SOUL"
+      title: "Five Branches, One Root"
+      lede: "五种品质，从同一个稳定的内核中生长。"
+      figures:
+        - file: 16.svg
+          description: "勇气、独处、领导力、胆识和谦逊，从同一个稳定的内核生长。"
+      text: |
+        - **Courage · 勇气**，愿意行动，并接受失败、损失等可能的后果。
+        - **Solitude · 独处**，能够自在地与自己相处，减少对外部认可的依赖。
+        - **Leadership · 领导力**，能够作决定、承担责任、理解他人，在需要时寻求帮助，并为共同目标出力。
+        - **Nerve · 面对不确定性的胆识**，在结果仍未明朗时作出判断，并采取行动。
+        - **Humility · 谦逊**，承认自己知识的边界，并继续学习。
+
+        这些品质不是五门可以独立打分的课程，而是从稳定的内核、健康的环境和真实的经历中逐渐生长出来的。
+
+        成长需要适当的挑战，却不意味着人为制造苦难。温暖的关系、恰当的支持、言传身教，以及允许一个人自己经历和判断的空间，都非常重要。
+
+        *Cultivate the conditions, rather than manufacture the outcome.*
+- numeral: V
+  id: the-highest-freedom
+  title: "The Highest Freedom"
+  subtitle: "自由的最终含义"
+  reflections:
+    - number: "17"
+      id: the-art-of-addition-and-subtraction
+      category: "FREEDOM"
+      title: "The Art of Addition and Subtraction"
+      lede: "前四种自由需要获得，最高层次的自由需要放下。"
+      figures:
+        - file: 17.svg
+          description: "生存、身体、经济、社会与公民、思想与精神，是书里讨论的五个自由维度。"
+        - file: 17-detail.svg
+          description: "加法增加资源和选择，减法减少欲望、恐惧和对外界认可的依赖。"
+      text: |
+        五种相互交叠的自由。为了视觉表达采用层级排列，但它们并不是必须逐级完成的固定阶梯。
+
+        1. **Survival Freedom · 生存自由**
+        2. **Bodily Freedom · 身体自由**
+        3. **Economic Freedom · 经济自由**
+        4. **Social and Civic Freedom · 社会与公民自由**
+        5. **Freedom of Thought and Spirit · 思想与精神自由**
+
+        经济自由可以给予一个人更多的选择，却无法告诉一个人应该选择什么。如果人生只停留在追求经济自由的阶段，就可能拥有很多选择，却没有真正想要前往的方向。
+
+        **Addition**
+
+        增加知识、技能、财富、资源与选择权。
+
+        Reduce external constraints.
+
+        **Subtraction**
+
+        减少过度的欲望、恐惧、执念与对外界认可的依赖。
+
+        Reduce internal constraints.
+
+        老子说，为学日益，为道日损。
+
+        我很喜欢书中将自由与熵联系起来的方式。我把这里的「熵」理解为一种比喻。前四种自由主要缓解外部条件带来的混乱，第五种自由则让我们看见并整理自己的内在混乱。
+
+        真正的精神自由，是能够独立思考、成为自己真正想成为的人，并且无论世界如何变化，都能够守住自己的立场。
+    - number: "18"
+      id: the-lone-oak
+      category: "EPILOGUE"
+      title: "The Lone Oak"
+      lede: "风不会停止，但树可以拥有自己的根。"
+      figures:
+        - file: 18.svg
+          description: "风经过橡树，根系仍留在土里。"
+        - file: 18-detail.svg
+          description: "水滴落到幼苗上，根须在土里逐渐伸展。"
+      text: |
+        **Freedom is not the absence of wind.**
+
+        书中最后的橡树隐喻，是我很喜欢的一个意象。
+
+        风代表世界中所有试图牵动我们的东西：欲望、恐惧、社会压力、诱惑和他人的评价。橡树并不是感受不到风，也不是不会感受到寒冷，而是不会因为这些感受而移动自己的根。
+
+        世界可以夺走一个人许多外在的东西，但一个人已经建立起来的判断力、人格和精神内核，并不那么容易被夺走。
+
+        我希望自己能够成为这样的人。不是永远不需要别人，也不是永远不会受到影响，而是即使熟悉的支持消失，依然能够判断处境、作出选择、寻求帮助，并承担选择带来的后果。
+
+        *“Nothing is at last sacred but the integrity of your own mind.”*
+
+        — Ralph Waldo Emerson, [*Self-Reliance*](https://emersoncentral.com/texts/essays-first-series/self-reliance/)
+
+        *Firm the soil. Water the right root. Leave room to grow.*

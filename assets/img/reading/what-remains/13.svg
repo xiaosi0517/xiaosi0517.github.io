@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 200" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui, sans-serif" role="img" aria-labelledby="title description">
+  <title id="title">What cannot be easily measured</title>
+  <desc id="description">Above the waterline are visible achievements. Below it are the larger, less visible capacities that support them.</desc>
+  <path d="M71 68 121 34 155 49 185 18 222 36 267 68 227 134 180 182 131 148Z" stroke="#a4b496" fill="#dce4d4" stroke-width="1.6"/>
+  <path d="M71 68 121 34 155 49 185 18 222 36 267 68" stroke="#a4b496" fill="#faf8f2" stroke-width="1.6"/>
+  <path d="M12 68h316" stroke="#52694a" fill="none" stroke-width="1.3"/>
+  <text x="170" y="61" font-size="9" fill="#343a32" text-anchor="middle">Scores / Certificates / Achievements</text>
+  <text x="170" y="93" font-size="11" fill="#343a32" text-anchor="middle">Judgment · Character · Trust</text>
+  <text x="170" y="112" font-size="11" fill="#343a32" text-anchor="middle">Composure · Creativity</text>
+  <text x="170" y="130" font-size="11" fill="#343a32" text-anchor="middle">Independence</text>
+  <text x="170" y="148" font-size="10" fill="#343a32" text-anchor="middle">Ability to Learn</text>
+  <text x="302" y="61" font-size="9" fill="#8b735d" text-anchor="middle">Visible</text>
+  <text x="302" y="86" font-size="9" fill="#52694a" text-anchor="middle">Less visible</text>
+</svg>

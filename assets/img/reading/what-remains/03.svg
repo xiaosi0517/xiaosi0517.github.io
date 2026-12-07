@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 185" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui, sans-serif" role="img" aria-labelledby="title description">
+  <title id="title">The right root</title>
+  <desc id="description">A single drop irrigates one selected root among several.</desc>
+  <path d="M170 8 C163 23 153 30 153 41 A17 17 0 0 0 187 41 C187 30 177 23 170 8" fill="#b5c5ba" stroke="#829b8d" />
+  <path d="M170 65 V91" stroke="#9aaa96" stroke-dasharray="3 5" stroke-width="2" />
+  <path d="M30 94 Q170 85 310 94 V177 H30 Z" fill="#e3dbca" />
+  <g fill="none" stroke="#aaa28c" stroke-width="2">
+  <path d="M70 91 L64 132 L46 151 M64 132 L87 153 M265 91 L270 135 L294 156 M270 135 L245 156" />
+  </g>
+  <g fill="none" stroke="#718563" stroke-width="3" stroke-linecap="round">
+  <path d="M170 91 V132 L170 174 M170 120 L125 158 M170 128 L214 165 M145 141 L132 175 M196 150 L230 174" />
+  </g>
+  <circle cx="170" cy="107" r="17" fill="#91a580" fill-opacity=".2" />
+  <text x="170" y="82" text-anchor="middle" font-size="11" fill="#647a59">The Right Root</text>
+</svg>
