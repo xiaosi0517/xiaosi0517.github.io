@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 200" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui, sans-serif" role="img" aria-labelledby="title description">
+  <title id="title">An inner center of gravity</title>
+  <desc id="description">External judgments scatter attention in one system. An inner center can receive feedback and remain stable in the other.</desc>
+  <circle cx="83" cy="91" r="51" fill="none" stroke="#8b735d"/>
+  <circle cx="66" cy="63" r="3" fill="#8b735d" stroke="none"/>
+  <circle cx="44" cy="103" r="3" fill="#8b735d" stroke="none"/>
+  <circle cx="101" cy="116" r="3" fill="#8b735d" stroke="none"/>
+  <circle cx="100" cy="78" r="3" fill="#8b735d" stroke="none"/>
+  <circle cx="59" cy="91" r="3" fill="#8b735d" stroke="none"/>
+  <circle cx="120" cy="91" r="3" fill="#8b735d" stroke="none"/>
+  <circle cx="81" cy="127" r="3" fill="#8b735d" stroke="none"/>
+  <circle cx="81" cy="49" r="3" fill="#8b735d" stroke="none"/>
+  <path d="M26 39l17 17m-8-1 8 1-1-8m-30 73 21-11m-6-3 6 3-3 7m99-83-11 14m-1-7 1 7 7-2" stroke="#8b735d" fill="none" stroke-width="1.6"/>
+  <circle cx="251" cy="91" r="51" fill="none" stroke="#a4b496"/>
+  <circle cx="251" cy="91" r="37" fill="none" stroke="#a4b496"/>
+  <circle cx="251" cy="91" r="23" fill="#dce4d4" stroke="#a4b496"/>
+  <circle cx="251" cy="91" r="7" fill="#52694a" stroke="#52694a"/>
+  <path d="M320 39l-26 22m3-8-3 8h9M321 123l-20-14m3 7-3-7 8 1" stroke="#52694a" fill="none" stroke-width="1.6"/>
+  <text x="83" y="162" font-size="12" fill="#8b735d" text-anchor="middle">High Entropy</text>
+  <text x="83" y="179" font-size="10" fill="#8b735d" text-anchor="middle">External Scoreboard</text>
+  <text x="251" y="162" font-size="12" fill="#52694a" text-anchor="middle">Inner Order</text>
+  <text x="251" y="179" font-size="10" fill="#52694a" text-anchor="middle">Inner Scoreboard</text>
+</svg>

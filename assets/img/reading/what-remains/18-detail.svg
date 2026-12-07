@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 110" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui, sans-serif" role="img" aria-labelledby="title description">
+  <title id="title">Room to grow</title>
+  <desc id="description">A single droplet falls toward a rooted seedling, recalling the earlier drip irrigation motif.</desc>
+  <path d="M45 69 Q170 63 295 69 V110 H45 Z" fill="#ded6c4" />
+  <path d="M170 69 V42 Q153 26 138 36 Q145 54 170 52 M170 46 Q184 22 200 28 Q199 48 170 53" stroke="#819675" fill="#c2d0b6" stroke-width="1.5" />
+  <path d="M170 69 L153 91 M170 69 L185 94 M170 69 V102" fill="none" stroke="#819675" stroke-width="1.5" />
+  <path d="M170 3 C163 13 162 17 170 21 C178 17 177 13 170 3" fill="#b3c5ba" stroke="#8da397" />
+</svg>

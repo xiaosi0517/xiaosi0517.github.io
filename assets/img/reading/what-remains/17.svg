@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 200" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui, sans-serif" role="img" aria-labelledby="title description">
+  <title id="title">Five dimensions of freedom</title>
+  <desc id="description">Survival, bodily, economic, social and civic, and freedom of thought and spirit overlap.</desc>
+  <rect x="52" y="14" width="236" height="40" rx="19" fill="#a4b496" stroke="#52694a"/>
+  <text x="170" y="37" font-size="12" fill="#343a32" text-anchor="middle">Freedom of Thought and Spirit</text>
+  <rect x="44" y="48" width="252" height="40" rx="19" fill="#c6d1bc" stroke="#52694a"/>
+  <text x="170" y="71" font-size="12" fill="#343a32" text-anchor="middle">Social and Civic Freedom</text>
+  <rect x="36" y="82" width="268" height="40" rx="19" fill="#dce4d4" stroke="#52694a"/>
+  <text x="170" y="105" font-size="12" fill="#343a32" text-anchor="middle">Economic Freedom</text>
+  <rect x="28" y="116" width="284" height="40" rx="19" fill="#e4e7da" stroke="#52694a"/>
+  <text x="170" y="139" font-size="12" fill="#343a32" text-anchor="middle">Bodily Freedom</text>
+  <rect x="20" y="150" width="300" height="40" rx="19" fill="#e9dfd0" stroke="#52694a"/>
+  <text x="170" y="173" font-size="12" fill="#343a32" text-anchor="middle">Survival Freedom</text>
+</svg>

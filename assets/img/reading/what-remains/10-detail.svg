@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 200" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui, sans-serif" role="img" aria-labelledby="title description">
+  <title id="title">Playing, understanding, composing</title>
+  <desc id="description">Three original music sketches show played notes, related notes, and an emerging melody.</desc>
+  <path d="M17 82h83" stroke="#a4b496" fill="none" stroke-width="0.75"/>
+  <path d="M17 89h83" stroke="#a4b496" fill="none" stroke-width="0.75"/>
+  <path d="M17 96h83" stroke="#a4b496" fill="none" stroke-width="0.75"/>
+  <path d="M17 103h83" stroke="#a4b496" fill="none" stroke-width="0.75"/>
+  <path d="M17 110h83" stroke="#a4b496" fill="none" stroke-width="0.75"/>
+  <circle cx="29" cy="97" r="3.2" fill="#52694a" stroke="#52694a"/>
+  <path d="M32 97v-17" stroke="#52694a" fill="none" stroke-width="1"/>
+  <circle cx="46" cy="91" r="3.2" fill="#52694a" stroke="#52694a"/>
+  <path d="M49 91v-17" stroke="#52694a" fill="none" stroke-width="1"/>
+  <circle cx="63" cy="100" r="3.2" fill="#52694a" stroke="#52694a"/>
+  <path d="M66 100v-17" stroke="#52694a" fill="none" stroke-width="1"/>
+  <circle cx="81" cy="87" r="3.2" fill="#52694a" stroke="#52694a"/>
+  <path d="M84 87v-17" stroke="#52694a" fill="none" stroke-width="1"/>
+  <text x="59" y="142" font-size="11" fill="#343a32" text-anchor="middle">Playing</text>
+  <path d="M125 78h83" stroke="#a4b496" fill="none" stroke-width="0.75"/>
+  <path d="M125 85h83" stroke="#a4b496" fill="none" stroke-width="0.75"/>
+  <path d="M125 92h83" stroke="#a4b496" fill="none" stroke-width="0.75"/>
+  <path d="M125 99h83" stroke="#a4b496" fill="none" stroke-width="0.75"/>
+  <path d="M125 106h83" stroke="#a4b496" fill="none" stroke-width="0.75"/>
+  <circle cx="137" cy="93" r="3.2" fill="#52694a" stroke="#52694a"/>
+  <path d="M140 93v-17" stroke="#52694a" fill="none" stroke-width="1"/>
+  <circle cx="154" cy="87" r="3.2" fill="#52694a" stroke="#52694a"/>
+  <path d="M157 87v-17" stroke="#52694a" fill="none" stroke-width="1"/>
+  <circle cx="171" cy="96" r="3.2" fill="#52694a" stroke="#52694a"/>
+  <path d="M174 96v-17" stroke="#52694a" fill="none" stroke-width="1"/>
+  <path d="M136 70q18-15 36-4" stroke="#8b735d" fill="none" stroke-width="1.6"/>
+  <text x="167" y="142" font-size="11" fill="#343a32" text-anchor="middle">Understanding</text>
+  <path d="M233 74h83" stroke="#a4b496" fill="none" stroke-width="0.75"/>
+  <path d="M233 81h83" stroke="#a4b496" fill="none" stroke-width="0.75"/>
+  <path d="M233 88h83" stroke="#a4b496" fill="none" stroke-width="0.75"/>
+  <path d="M233 95h83" stroke="#a4b496" fill="none" stroke-width="0.75"/>
+  <path d="M233 102h83" stroke="#a4b496" fill="none" stroke-width="0.75"/>
+  <circle cx="245" cy="89" r="3.2" fill="#52694a" stroke="#52694a"/>
+  <path d="M248 89v-17" stroke="#52694a" fill="none" stroke-width="1"/>
+  <circle cx="262" cy="83" r="3.2" fill="#52694a" stroke="#52694a"/>
+  <path d="M265 83v-17" stroke="#52694a" fill="none" stroke-width="1"/>
+  <circle cx="279" cy="92" r="3.2" fill="#52694a" stroke="#52694a"/>
+  <path d="M282 92v-17" stroke="#52694a" fill="none" stroke-width="1"/>
+  <circle cx="297" cy="79" r="3.2" fill="#52694a" stroke="#52694a"/>
+  <path d="M300 79v-17" stroke="#52694a" fill="none" stroke-width="1"/>
+  <path d="M239 107q41 22 66-5" stroke="#8b735d" fill="none" stroke-width="1.6"/>
+  <text x="275" y="142" font-size="11" fill="#343a32" text-anchor="middle">Composing</text>
+</svg>

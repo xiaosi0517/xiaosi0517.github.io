@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 200" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui, sans-serif" role="img" aria-labelledby="title description">
+  <title id="title">Invert the question</title>
+  <desc id="description">Work backward from a destination to the capacities it requires, then lay out a path.</desc>
+  <rect x="11" y="77" width="90" height="44" rx="4" fill="#dce4d4" stroke="#52694a"/>
+  <rect x="125" y="77" width="90" height="44" rx="4" fill="#dce4d4" stroke="#52694a"/>
+  <rect x="239" y="77" width="90" height="44" rx="4" fill="#dce4d4" stroke="#52694a"/>
+  <path d="M105 99H121m-6 -5 6 5-6 5" stroke="#52694a" fill="none" stroke-width="1.6"/>
+  <path d="M219 99H235m-6 -5 6 5-6 5" stroke="#52694a" fill="none" stroke-width="1.6"/>
+  <text x="56" y="104" font-size="12" fill="#343a32" text-anchor="middle">Destination</text>
+  <text x="170" y="104" font-size="12" fill="#343a32" text-anchor="middle">Capacities</text>
+  <text x="284" y="104" font-size="12" fill="#343a32" text-anchor="middle">Path</text>
+  <text x="170" y="151" font-size="13" fill="#52694a" text-anchor="middle">Invert the Question</text>
+</svg>

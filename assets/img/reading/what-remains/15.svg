@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 200" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui, sans-serif" role="img" aria-labelledby="title description">
+  <title id="title">What the journey leaves within us</title>
+  <desc id="description">A winding mountain trail passes markers for learning, judgment, and resilience before the summit outcome.</desc>
+  <path d="M17 172 82 97l28 29 95-100 117 146Z" stroke="#a4b496" fill="#dce4d4" stroke-width="1.6"/>
+  <path d="M153 79l52-53 50 62-26-9-19 9-17-20-20 14Z" stroke="#a4b496" fill="#faf8f2" stroke-width="1.6"/>
+  <path d="M62 170c26-22 90-9 94-27 4-15-37-13-11-29s62-10 51-26-12-23 9-62" fill="none" stroke="#52694a" stroke-width="2.5" stroke-dasharray="4 4"/>
+  <circle cx="110" cy="157" r="3" fill="#c9b88e" stroke="#8b735d"/>
+  <circle cx="149" cy="125" r="3" fill="#c9b88e" stroke="#8b735d"/>
+  <circle cx="189" cy="101" r="3" fill="#c9b88e" stroke="#8b735d"/>
+  <circle cx="205" cy="26" r="3" fill="#c9b88e" stroke="#8b735d"/>
+  <text x="100" y="148" font-size="10" fill="#343a32" text-anchor="middle">Learning</text>
+  <text x="111" y="119" font-size="10" fill="#343a32" text-anchor="middle">Judgment</text>
+  <text x="231" y="110" font-size="10" fill="#343a32" text-anchor="middle">Resilience</text>
+  <text x="245" y="24" font-size="11" fill="#343a32" text-anchor="middle">Outcome</text>
+</svg>
